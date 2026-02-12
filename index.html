@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Supply Chain Visibility</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Supply Chain Visibility Dashboard</h1>
+</header>
+
+<section class="track">
+<h2>Track Product</h2>
+<input type="text" id="productId" placeholder="Enter Product ID">
+<button onclick="trackProduct()">Track</button>
+<p id="result"></p>
+</section>
+
+<section class="dashboard">
+<h2>Shipment Dashboard</h2>
+<table>
+<tr>
+<th>ID</th>
+<th>Product</th>
+<th>Location</th>
+<th>Status</th>
+</tr>
+<tbody id="tableData"></tbody>
+</table>
+</section>
+
+<section class="admin">
+<h2>Add New Shipment</h2>
+<input type="text" id="pid" placeholder="Product ID">
+<input type="text" id="pname" placeholder="Product Name">
+<input type="text" id="plocation" placeholder="Location">
+<input type="text" id="pstatus" placeholder="Status">
+<button onclick="addShipment()">Add</button>
+</section>
+
+<section class="update">
+<h2>Update Shipment</h2>
+<input type="text" id="upid" placeholder="Product ID">
+<input type="text" id="uplocation" placeholder="New Location">
+<input type="text" id="upstatus" placeholder="New Status">
+<button onclick="updateShipment()">Update Shipment</button>
+</section>
+
+<button onclick="printExcelLayout()">Print Excel Format</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
